@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gate-bench"
+version = "0.1.0"
+description = "Performance benchmarks for Maelstrom Gate — prove it's production-fast."
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = [
+    "maelstrom-gate>=0.1.0",
+]
+
+[project.optional-dependencies]
+policy = ["gate-policy>=0.1.0"]
+dev = ["pytest>=7.0"]
