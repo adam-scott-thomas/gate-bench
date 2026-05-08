@@ -10,7 +10,7 @@ HEADER = f"{'Scenario':<40} {'Throughput':>12}  {'p50':>8}  {'p95':>8}  {'p99':>
 SEP = "-" * 80
 
 print("=" * 80)
-print("  Maelstrom Gate -- Performance Benchmarks")
+print("  Gatekeeper -- Performance Benchmarks")
 print("=" * 80)
 
 # --- Core benchmarks ---

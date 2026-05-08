@@ -5,8 +5,8 @@ Covers: filter latency, tool count scaling, mode zones, envelope signing.
 
 from __future__ import annotations
 
-from maelstrom_gate.core import Gate, Tool
-from maelstrom_gate.envelope import build_envelope
+from gatekeeper.core import Gate, Tool
+from gatekeeper.envelope import build_envelope
 
 from gate_bench.runner import bench, BenchResult
 

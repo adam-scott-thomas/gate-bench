@@ -9,7 +9,7 @@ description = "Performance benchmarks for Maelstrom Gate — prove it's producti
 requires-python = ">=3.10"
 license = {text = "Apache-2.0"}
 dependencies = [
-    "maelstrom-gate>=0.1.0",
+    "gate-keeper>=1.0.0",
 ]
 
 [project.optional-dependencies]

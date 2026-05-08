@@ -4,7 +4,7 @@
 [![tests](https://img.shields.io/badge/tests-7_passing-brightgreen)]()
 [![license](https://img.shields.io/badge/license-Apache_2.0-green)]()
 
-> Performance benchmarks for Maelstrom Gate.
+> Performance benchmarks for Gatekeeper.
 
 Measures filter latency, envelope throughput, and policy overhead across tool
 counts (10/100/1000), mode zones, and rule counts (5/20/100). Produces the
@@ -75,8 +75,8 @@ benchmark that lies is worse than no benchmark).
 
 ## How it fits
 
-Reference and sizing for [Maelstrom Gate](https://github.com/adam-scott-thomas/maelstrom-gate).
-Depends on `maelstrom-gate`. Optional pair with `gate-policy`.
+Reference and sizing for [Gatekeeper](https://github.com/adam-scott-thomas/gate-keeper).
+Depends on `gate-keeper`. Optional pair with `gate-policy`.
 
 ## License
 

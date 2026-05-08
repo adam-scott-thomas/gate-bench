@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from maelstrom_gate.core import Gate, Tool
+from gatekeeper.core import Gate, Tool
 from gate_policy.integration import PolicyGate
 from gate_policy.models import Policy, Rule, Condition, Effect
 
